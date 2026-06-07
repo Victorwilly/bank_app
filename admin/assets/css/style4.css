@@ -1,0 +1,246 @@
+body, html{
+  height: 100%;
+  width: 100%;
+  font-family: calibri;
+}
+#mynavbar ul li a{
+  font-weight: bolder;
+  text-decoration: none;
+  color: white;
+  font-size: 13pt;
+  margin-right: 20px;
+  letter-spacing: 3px;
+}
+
+.welcome{
+  margin-top: 3.8%;
+  background-color: #062489;
+  color: white;
+  padding: 5px;
+}
+.welcome .fa-user, .welcome .fa-group{
+  font-size: 20px;
+  border: 1px solid white;
+  border-radius: 100px;
+  padding: 10px;
+}
+.welcome .first{
+  border-right: 1px solid white;
+}
+
+/*design for listing*/
+#lists{
+  margin-top: 10%;
+}
+.list .listt ul .active a{
+  color: #062489;
+  background-color: white;
+}
+.list .listt ul  a{
+  color: #062489;
+}
+.list .listt ul a:hover{
+  color: #062489;
+  background-color: white;
+}
+.list a{
+  text-decoration: none;  
+}
+.list .list2{
+  margin-top: -4%;  
+}
+
+
+.list2 .listlist{
+  border: 1px solid #062489;
+  width: 100%;
+  padding: 5px;
+}
+.list2 .listlist span{
+  background-color: #062489;
+  color: white;
+  font-size: 25px;
+  border: 1px solid #062489;
+  border-radius: 50px;
+  padding: 10px;
+}
+
+.list2 .listlist2{
+  margin-top: 2%;
+}
+.list2 .listlist2 .row1{
+  background-color: #062489;
+  color: white;
+  width: 50%;
+  padding: 2px;
+}
+.list2 .listlist2 .row1 span{
+  font-size: 30px;
+  margin-top: 15px;
+}
+.list2 .listlist2 .row2{
+  background-color: white;
+  color: white;
+  width: 50%;
+  padding: 3px;
+  border: 1px solid #062489;
+}
+.list2 .listlist2 a{
+  background-color: #062489;
+  color: white;
+}
+.list2 .listlist2 #rowww{
+   margin-top: 2%;
+}
+.list2 .listlist2 #row2{
+  color: #062489;
+}
+.list2 .listlist2 #row3{
+  margin-top: 5%;
+}
+.list2 .listlist2 #row3 video{
+  width: 100%;
+  height: 500px;
+  margin-left: -5%;
+}
+
+
+#menu1{
+  margin-top: -5%;
+}
+#menu1 .first{
+  border: 1px solid #062489;
+  padding: 1px;
+}
+#menu1 .second{
+ margin-top: 2%;
+}
+
+#menu1 .second .form-group{
+   border: 1px solid #062489;
+   padding-left: 0px;
+   padding-top: 3px;
+}
+#menu1 .third{
+ margin-top: 2%;
+ border: 1px solid grey;
+ padding-left: 4px;
+}
+
+#menu1 .third button{
+ background-color: #062489;
+ color: white;
+ border-radius: 20px;
+}
+.deposit{
+   margin-top: 5%;
+}
+.deposit .first{
+  border: 1px solid #062489;
+  padding: 1px;
+}
+.deposit .second{
+  background-color: skyblue;
+  color: black;
+}
+.deposit .third a{
+  background-color: green;
+  color: white;
+  padding: 5px;
+}
+.deposit .fourth button{
+  background-color: #062489;
+  color: white;
+  margin-top: -10px;
+}
+.deposit .fourth p{
+  border: 1px solid grey;
+  padding: 5px;
+}
+.deposit .six .btn1{
+  background-color: #062489;
+  color: white;
+  border-radius: 20px;
+}
+#menu3, #menu2, #menu4, #menu5, #menu6{
+  margin-top: -13%;
+}
+#menu3 .first, #menu4 .first, #menu5 .first, #menu6 .first{
+  border: 1px solid #062489;
+  padding: 1px;
+}
+#menu2 .first{
+  border: 1px solid #062489;
+  padding: 1px;
+}
+#menu2 .btn3, #menu5 button, #menu6 button{
+  background-color: #062489;
+  color: white;
+  border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 800px){
+  .navbar-brand img{
+    width: 150px;
+    height: 80px;
+    margin-top: -20px;
+  }
+  #lists{
+    margin-top: 35%;
+  }
+  .list .list2{
+    margin-top: 1%;
+  }
+  .list .listt {
+      height: 100%;
+      width: 0;
+      position: fixed;
+    z-index: 1;
+      top: 90px;
+    left: -30px;
+      background-color: #eee;
+    transition: 0.5s;
+    padding-top: 60px;
+    overflow-x: hidden;
+  }
+  .listt .pushit{
+    padding-left: 22px;
+  }
+  .listt .pushit .closebtn {
+      margin-left: 90% !important;
+        margin-top: 15px;
+        font-size: 36px;
+        color: black !important;
+        cursor: pointer !important;
+  }
+    
+  .list .span{
+      display: block !important;
+      font-size: 25px !important;
+      color: black;
+      margin-left: 10px !important;
+      margin-top: 10%;
+  }
+  .list2 .listlist3 h2, .list2 .listlist2 h2{
+    font-size: 16pt;
+  }
+
+  
+  /*payment*/
+  .pay img{
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .pay, .payyy{
+    margin-top: 30%;
+  }
+}

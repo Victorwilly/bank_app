@@ -1,0 +1,40 @@
+.login-box, .register-box{
+	margin-top: 100px;
+}
+.login-box, .register-box{
+	padding: 10px;
+}
+.login-box input:focus, .register-box input:focus{
+	border-color: black;
+}
+
+.login-box p, .login-box p{
+	font-size: 20px;
+}
+
+
+@media screen and (max-width: 800px){
+
+	/*login page and register*/
+	.login-box, .register-box{
+		margin-top: 20px;
+	}
+	.login-box p{
+		margin-top: -3px;
+		font-size: 12px;
+	}
+	.login-box h3, .register-box h3{
+		font-size: 20px;
+	}
+	.login-box h3 strong, .register-box h3 strong{
+		font-size: 15px;
+	}
+	.login-box, .register-box{
+		box-shadow: none;
+		padding: 10px;
+		border: none;
+	}
+
+	
+}
+

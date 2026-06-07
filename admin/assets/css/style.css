@@ -1,0 +1,413 @@
+#home{
+	height: 100%;
+	width: 100%;
+	background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(../img/box-boxes-cargo-1267329.jpg) no-repeat center center fixed;
+	background-position: center;
+	background-size: cover;
+}
+body, html{
+	height: 100%;
+	width: 100%;
+	font-family: calibri;
+}
+.bar1, .bar2, .bar3 {
+	width: 25px;
+	height: 3px;
+	background-color: rgb(119,216,128);
+    margin: 6px 0;
+    transition: 0.4s;
+}
+
+.change .bar1 {
+	transform: rotate(-45deg) translate(-9px, 6px) ;
+}
+
+.change .bar2 {
+	opacity: 0;
+}
+
+.change .bar3 {
+    transform: rotate(45deg) translate(-8px, -8px) ;
+}
+
+.navbar-brand{
+	color: rgb(119,216,128);
+	font-size: 15pt;
+	margin-top: 20px;
+}
+.navbar-brand span{
+	font-size: 20pt;
+	font-weight: bolder;
+}
+.nav li a{
+	text-decoration: none;
+	color: rgb(119,216,128);
+	font-size: 13pt;
+	margin-top: 20px;
+	margin-right: 50px;
+	letter-spacing: 3px;
+	font-weight: bolder;
+}
+.nav li a:hover{
+	background: none;
+	color: white;
+	border-bottom: 2px solid rgb(119,216,128);
+}
+.text-center{
+	margin: 5px;
+}
+.text-center li{
+	font-size: 15pt;
+	list-style-type: none;
+	display: inline-block;
+	color: white;
+	margin: 20px;
+}
+.text-center span{
+	font-size: 15pt;
+	color: rgb(119,216,128);
+}
+.text{
+	margin-top: -5px;
+}
+.text h1{
+	font-size: 50pt;
+	color: white;
+}
+.text b{
+	font-weight: normal;
+	color: white;
+}
+.content{
+	margin-top: 80px;
+}
+.first:after{
+	width:90%;
+	height:1px;
+	background-color:rgb(119,216,128);
+	display: block;
+	content: " ";
+	margin-top: 10px;
+	border-radius:8px; 
+} 
+h1.second{
+	color: rgb(119,216,128);
+}
+.second:after{
+	width:45%;
+	height:1px;
+	background-color:white;
+	display: block;
+	content: " ";
+	margin-top: 10px;
+	border-radius:8px; 
+} 
+.photo img{
+	height: 100%;
+	width: 100%;
+	border-left: 2px solid rgb(119,216,128);
+	padding: 20px;
+}
+.photo:after{
+	width: 100%;
+	height:2px;
+	background-color: rgb(119,216,128);
+	display: block;
+	content: " ";
+	margin-top: 10px;
+	margin-left: -50px;
+	border-radius:8px; 
+} 
+
+.text-center h2:after{
+	width:250px;
+	height:03px;
+	background-color:rgb(119,216,128);
+	display: block;
+	content: " ";
+	margin: 0 auto;
+	margin-top: 20px;
+	border-radius:8px; 
+	margin-bottom:20px;
+}
+.about{
+	text-align: justify;
+}
+.well{
+	text-align: center;
+	background: rgb(119,216,128);
+	border-radius: 0px;
+}
+#slide{
+	height: 100%;
+	width: 100%;
+	background: rgb(119,216,128);
+}
+ .carousel-inner > .item > img,
+  .carousel-inner > .item > a > img {
+      width: 70%;
+      height: 550px;
+      margin: auto;
+  }
+.carousel-caption{
+	color: white;
+	font-size: 6rem;
+}
+
+#service{
+	margin-top: 5%;
+	border-bottom: 10px solid rgb(119,216,128);
+}
+#service h2{
+	letter-spacing: 5px;
+}
+#service h2:after{
+	width:250px;
+	height:03px;
+	background-color: rgb(119,216,128);
+	display: block;
+	content: " ";
+	margin: 0 auto;
+	margin-top: 10px;
+	border-radius:8px; 
+	margin-bottom:30px;
+}
+#service h4{
+	font-weight: bold;
+}
+#service input{
+	border: none;
+	width: 80%;
+	border-bottom: 5px solid rgb(119,216,128);
+}
+#service select{
+	border: none;
+	width: 80%;
+	border-bottom: 5px solid rgb(119,216,128);
+}
+input[type=submit]{
+	background: rgb(119,216,128);
+	color: black;
+	font-size: 14pt;
+	font-weight: bold;
+	margin-top: 30px;
+	margin-bottom: 30px;
+	padding: 10px 20px;
+}
+
+#track{
+	margin-top: 5%;
+}
+#track h2{
+	letter-spacing: 5px;
+}
+#track input{
+	border: none;
+	width: 80%;
+	border: 3px solid rgb(119,216,128);
+}
+#track input[type=submit]{
+	border: none;
+}
+#track .pic{
+	border-right: 2px solid rgb(119,216,128);
+	padding: 20px;
+}
+#track .pic:after{
+	width: 100%;
+	height:2px;
+	background-color: rgb(119,216,128);
+	display: block;
+	content: " ";
+	margin-top: 20px;
+	margin-left: 0px;
+	border-radius:8px; 
+}
+#contact{
+	margin-top: 10%;
+}
+#contact  h2{
+	letter-spacing: 5px;
+}
+#contact p{
+	margin-top: 40px;
+}
+.header{
+	background: black;
+	color: white;
+}
+#contact .well{
+	height: 200px;
+}
+
+.footer{
+	width: 100%;
+	font-family: calibri;
+	background:black;
+	margin-top: 6%;
+	color: white;
+}
+.footer h5{
+	font-size: 1.8rem;
+	font-weight: bold;
+}
+.footer .col-sm-4{
+	margin-top: 8%;
+}
+.footer .col-sm-2{
+	margin-top: 8%;
+}
+.footer .ul{
+	list-style: none;
+	font-size: 15pt;
+}
+.footer .ul li{
+	display: inline-block;
+	margin:10px;
+}
+.footer .ul li a{
+	text-decoration: none;
+	font-weight: bold;
+	color:rgb(119,216,128);
+}
+.footer .ul li a:hover{
+	color:grey;
+}
+.box{
+	border: 2px solid black;
+	height: 150px;
+	padding: 10px 30px;
+}
+
+.tracking h3:after{
+	width: 100%;
+	height:2px;
+	background-color: rgb(119,216,128);
+	display: block;
+	content: " ";
+	margin-top: 5px;
+	margin-left: 0px;
+	border-radius:8px; 
+}
+.tracking p{
+	background:  rgb(119,216,128);;
+	color: black;
+	padding: 5px 15px;
+}
+.history h2:after{
+	width: 100%;
+	height:2px;
+	background-color: rgb(119,216,128);
+	display: block;
+	content: " ";
+	margin-top: 5px;
+	margin-left: 0px;
+	border-radius:8px; 
+	margin-bottom: 20px;
+}
+.case{
+	width: 50%;
+	margin-right: auto;
+	margin-left: auto;
+}
+.table{
+	border: 5px solid rgb(119,216,128);
+	padding: 10px 30px;
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 800px){
+	#home{
+		height: auto;
+		width: 100%;
+	}
+	.text h1{
+		font-size: 30pt;
+	}
+	.text{
+		margin-top: -40px;
+	}
+	#slide{
+		height: 60%;
+	}
+	.carousel-inner > .item > img,
+	.carousel-inner > .item > a > img {
+	      width: 100%;
+	      height: 100%;
+	      margin: auto;
+	}
+	.carousel-caption{
+		color: white;
+		font-size: 3rem;
+	}
+	.text-center h2:after{
+		margin-top: 10px;
+	}
+	#about{
+		margin-top: 10%;
+	}
+	#about h2{
+		font-size: 17pt;
+		letter-spacing: 2px;
+		font-weight: bold;
+	}
+	#slide h2{
+		font-size: 17pt;
+		letter-spacing: 2px;
+		font-weight: bold;
+	}
+	#service{
+		margin-top: 10%;
+	}
+	#service h2{
+		font-size: 17pt;
+		letter-spacing: 2px;
+		font-weight: bold;
+	}
+	#service input{
+		width: 100%;
+	}
+	#service select{
+		width: 100%;
+	}
+	.pack{
+		margin-bottom: 20px;
+	}
+	#track{
+		margin-top: 15%;
+	}
+	#track input{
+		width: 100%;
+	}
+	#track h2{
+		font-size: 17pt;
+		letter-spacing: 2px;
+		font-weight: bold;
+	}
+	#contact{
+		margin-top: 10%;
+	}
+	.news{
+		margin-bottom: 50px;
+	}
+
+	.case{
+		width: 100%;
+		margin-right: auto;
+		margin-left: auto;
+	}
+
+
+
+}
+
+
+
+
